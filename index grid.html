@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.container {
+  display: grid;
+  grid-template-columns: 200px auto;
+  grid-row: 120px auto 120px;
+  height:100vh;
+}
+.header {
+ background-color: greenyellow;
+    padding: 40px;
+    font-size: 20px;
+}
+.nav {
+  background-color: rgb(210,230,210);
+  grid-area: 1/1/4/2;
+  padding: 40px;
+  font-size: 20px;
+}
+
+  
+.article {
+background-color:white;
+  grid-area:2/2/3/3;
+  padding:60px;
+   font-size: 20px;
+}
+
+.footer {
+    background-color: greenyellow;
+  grid-area:3/2/4/3;
+  padding: 40px;
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="nav">Nav</div>
+  <div class="header">Header</div>
+  <div class="article">Article </div>
+  <div class="footer">Footer</div>
+</div>
+
+</body>
+</html>
+
+
